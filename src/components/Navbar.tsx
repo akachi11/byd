@@ -1,5 +1,5 @@
 import { Globe, Menu, X, ChevronRight } from 'lucide-react'
-import React, { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 
 const globalItems = [
