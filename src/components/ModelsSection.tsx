@@ -9,7 +9,7 @@ const models = [
         accel: '3.9',
         tag: 'Flagship',
         image: 'https://www.byd.com/material/byd-site/america-public/new-homepage/kv-banner/%E7%BD%91%E9%A1%B5banner%E6%94%B9%E7%89%8820250625pc.jpg',
-        href: '/us/car/han-ev',
+        href: '/models/han',
     },
     {
         name: 'YANGWANG U9',
@@ -19,7 +19,7 @@ const models = [
         accel: '2.36',
         tag: 'Performance',
         image: 'https://www.byd.com/material/byd-site/mx/-new-homepage/main-banners/u9-homepage-banner-pc.jpg',
-        href: '/us/car/yangwang-u9',
+        href: '/models/yangwang-u9',
     },
 ]
 
@@ -34,7 +34,7 @@ const ModelsSection = () => {
                     <h2 className='text-white text-4xl lg:text-5xl font-light tracking-wider'>Electric Vehicles</h2>
                 </div>
                 <a
-                    href='/us'
+                    href='/models'
                     className='mt-6 lg:mt-0 text-gray-400 text-sm tracking-[3px] uppercase hover:text-white transition-colors border-b border-gray-600 hover:border-white pb-1'
                 >
                     View All Models →

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react"
+import { useNavigate } from "react-router-dom"
 
 const DURATION = 5500
 
@@ -9,6 +10,7 @@ const slides = [
         model: "YANGWANG U9",
         tagline: "Fastest Electric Vehicle on Earth",
         cta: "Explore",
+        link: "/models/yangwang-u9"
     },
     {
         image: "https://www.byd.com/material/byd-site/america-public/new-homepage/kv-banner/%E7%BD%91%E9%A1%B5banner%E6%94%B9%E7%89%8820250625pc.jpg",
@@ -16,6 +18,7 @@ const slides = [
         model: "BYD HAN",
         tagline: "Redefining the Electric Sedan",
         cta: "Discover",
+        link: "/models/han"
     },
 ]
 
@@ -28,6 +31,7 @@ export default function HeroSlider() {
     const pauseAccumRef = useRef(0)
     const pauseStartRef = useRef<number | null>(null)
     const startTimeRef = useRef(Date.now())
+    const navigate = useNavigate()
 
     useEffect(() => {
         const id = "byd-hero-kf"
@@ -143,6 +147,7 @@ export default function HeroSlider() {
                     style={{ ...fadeUp("0.38s"), fontFamily: "'Barlow Condensed', sans-serif", fontSize: 11, letterSpacing: 4, textTransform: "uppercase", color: "#fff", background: "transparent", border: "1px solid rgba(255,255,255,0.55)", padding: "13px 32px", cursor: "pointer", transition: "background 0.22s, border-color 0.22s, color 0.22s" }}
                     onMouseEnter={(e) => { e.currentTarget.style.background = "#fff"; e.currentTarget.style.color = "#000"; e.currentTarget.style.borderColor = "#fff" }}
                     onMouseLeave={(e) => { e.currentTarget.style.background = "transparent"; e.currentTarget.style.color = "#fff"; e.currentTarget.style.borderColor = "rgba(255,255,255,0.55)" }}
+                    onClick={() => navigate(slide.link)}
                 >
                     {slide.cta} →
                 </button>
