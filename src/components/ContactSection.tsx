@@ -26,7 +26,7 @@ const ContactSection = () => {
     const inputClass = 'w-full bg-transparent border-b border-gray-700 text-white text-sm py-2.5 focus:outline-none focus:border-white transition-colors placeholder-gray-700'
 
     return (
-        <section className='bg-[#0d0d0d] flex flex-col lg:flex-row min-h-[700px]'>
+        <section className='bg-[#0d0d0d] flex flex-col lg:flex-row min-h-175'>
 
             {/* Left: image */}
             <div className='relative lg:w-1/2 h-64 lg:h-auto overflow-hidden'>
@@ -35,7 +35,7 @@ const ContactSection = () => {
                     alt='Contact BYD'
                     className='w-full h-full object-cover'
                 />
-                <div className='absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-black/10 lg:bg-gradient-to-r lg:from-black/60 lg:to-transparent' />
+                <div className='absolute inset-0 bg-linear-to-t from-black/70 via-black/20 to-black/10 lg:bg-linear-to-r lg:from-black/60 lg:to-transparent' />
                 <div className='absolute bottom-8 left-8 lg:bottom-16 lg:left-12'>
                     <p className='text-[10px] tracking-[5px] text-white/50 uppercase mb-3'>Get in Touch</p>
                     <h2 className='text-white text-3xl lg:text-5xl font-light tracking-wide leading-tight'>

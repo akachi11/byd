@@ -110,7 +110,7 @@ const Navbar = () => {
 
             {/* ── Mobile drawer ── */}
             <div
-                className={`fixed inset-0 z-[100] bg-gray-900 flex flex-col lg:hidden transition-transform duration-300 ease-in-out ${mobileOpen ? 'translate-x-0' : 'translate-x-full'}`}
+                className={`fixed inset-0 z-100 bg-gray-900 flex flex-col lg:hidden transition-transform duration-300 ease-in-out ${mobileOpen ? 'translate-x-0' : 'translate-x-full'}`}
             >
                 {/* Drawer header */}
                 <div className='flex justify-between items-center px-6 py-4 border-b border-gray-700/60'>

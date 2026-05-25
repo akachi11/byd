@@ -56,7 +56,7 @@ const ModelsSection = () => {
                             alt={model.name}
                             className='w-full h-full object-cover transition-transform duration-700 group-hover:scale-105'
                         />
-                        <div className='absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent' />
+                        <div className='absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent' />
 
                         <div className='absolute top-5 left-5'>
                             <span className='text-[9px] tracking-[4px] uppercase text-white/60 border border-white/20 px-3 py-1'>
