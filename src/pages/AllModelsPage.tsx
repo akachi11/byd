@@ -62,7 +62,7 @@ function ModelCard({ model, index, onClick }: { model: BYDModel; index: number; 
             initial={{ opacity: 0, y: 48 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: index * 0.07 }}
-            className="group relative w-full overflow-hidden rounded-2xl border border-white/5 bg-gradient-to-br from-white/5 to-transparent p-6 backdrop-blur-sm cursor-pointer"
+            className="group relative w-full overflow-hidden rounded-2xl border border-white/5 bg-linear-to-br from-white/5 to-transparent p-6 backdrop-blur-sm cursor-pointer"
             onClick={() => onClick(model)}
             onMouseEnter={() => setHovered(true)}
             onMouseLeave={() => setHovered(false)}
@@ -98,7 +98,7 @@ function ModelCard({ model, index, onClick }: { model: BYDModel; index: number; 
                         transition={{ duration: 0.5 }}
                         onError={(e: any) => { (e.target as HTMLImageElement).style.opacity = "0.3"; }}
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent pointer-events-none" />
+                    <div className="absolute inset-0 bg-linear-to-t from-black via-transparent to-transparent pointer-events-none" />
                 </div>
 
                 <div>
@@ -161,7 +161,7 @@ export default function AllModelsPage({ models }: AllModelsPageProps) {
             {/* Hero */}
             <div ref={heroRef} className="relative h-screen flex items-center justify-center overflow-hidden">
                 <motion.div
-                    className="absolute inset-0 bg-gradient-to-b from-blue-600/20 via-transparent to-transparent"
+                    className="absolute inset-0 bg-linear-to-b from-blue-600/20 via-transparent to-transparent"
                     style={{ y: heroY }}
                 />
                 <motion.div
@@ -187,7 +187,7 @@ export default function AllModelsPage({ models }: AllModelsPageProps) {
             </div>
 
             {/* Filters and Search */}
-            <div className="relative z-20 sticky top-0 bg-black/95 backdrop-blur-md border-b border-white/5 py-6">
+            <div className="z-20 sticky top-0 bg-black/95 backdrop-blur-md border-b border-white/5 py-6">
                 <div className="max-w-7xl mx-auto px-4 space-y-6">
                     <div>
                         <input

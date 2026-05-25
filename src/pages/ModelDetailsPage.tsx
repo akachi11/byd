@@ -4,11 +4,6 @@ import type { BYDModel } from "./AllModelsPage";
 import { useParams } from "react-router-dom";
 import { MODELS } from "../data/models";
 
-interface ModelDetailsPageProps {
-    model: BYDModel;
-    onBack: () => void;
-}
-
 const SERIES_COLORS: Record<string, string> = {
     Ocean: "#0EA5E9",
     Dynasty: "#F97316",
@@ -39,7 +34,7 @@ function QuoteModal({ model, variant, onClose }: { model: BYDModel; variant: num
                 initial={{ opacity: 0, y: 60, scale: 0.92 }}
                 animate={{ opacity: 1, y: 0, scale: 1 }}
                 exit={{ opacity: 0, y: 40, scale: 0.95 }}
-                className="w-full max-w-lg rounded-2xl bg-gradient-to-b from-white/10 to-transparent border border-white/10 p-8 backdrop-blur-xl"
+                className="w-full max-w-lg rounded-2xl bg-linear-to-b from-white/10 to-transparent border border-white/10 p-8 backdrop-blur-xl"
             >
                 {!submitted ? (
                     <>
@@ -164,13 +159,13 @@ export default function ModelDetailsPage() {
                 transition={{ duration: 0.6 }}
                 className="relative h-96 overflow-hidden"
             >
-                <div className="absolute inset-0 bg-gradient-to-b from-white/5 to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-b from-white/5 to-transparent" />
                 <img
                     src={model.image}
                     alt={model.name}
                     className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-black via-transparent to-transparent" />
 
                 <div className="absolute inset-0 flex items-end justify-between p-8">
                     <div>
@@ -349,7 +344,7 @@ export default function ModelDetailsPage() {
                                     transition={{ delay: i * 0.05 }}
                                     className="flex items-start gap-3"
                                 >
-                                    <div className="w-1 h-1 rounded-full mt-2 flex-shrink-0" style={{ background: model.color }} />
+                                    <div className="w-1 h-1 rounded-full mt-2 shrink-0" style={{ background: model.color }} />
                                     <p className="text-white/70 text-sm">{f}</p>
                                 </motion.div>
                             ))}
